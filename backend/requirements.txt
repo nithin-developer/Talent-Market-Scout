@@ -1,0 +1,33 @@
+# Agent orchestration
+langgraph
+langgraph-checkpoint
+
+# LLM and NVIDIA
+langchain
+langchain-core
+langchain-nvidia-ai-endpoints
+
+# Validation and configuration
+pydantic
+pydantic-settings
+python-dotenv
+
+# HTTP and API integration
+httpx
+tenacity
+
+# Terminal interface
+typer
+rich
+
+# API server
+fastapi
+uvicorn
+
+# Data processing
+numpy
+pandas
+
+# Testing
+pytest
+pytest-asyncio

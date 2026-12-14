@@ -1,0 +1,193 @@
+{
+  "role": "Software Engineer",
+  "location": "Austin, TX",
+  "summary": "The Austin, TX software engineering market shows active hiring with 97 total postings over the last 30 days, including 36 new postings in the past 7 days. Hiring is spread across 64 unique employers, led by Elastic with 11 postings. Salary transparency is complete: 100% of postings (97 of 97) disclose compensation. Annual salaries range from $77,845.97 to $360,006.25, with a median of $148,404.19. Data flags: limited_evidence = false; salary_available = true.",
+  "demand_and_volume": {
+    "total_postings": 97,
+    "unique_employers": 64,
+    "postings_last_7_days": 36,
+    "postings_last_30_days": 97,
+    "top_employers": [
+      {
+        "name": "Elastic",
+        "posting_count": 11
+      },
+      {
+        "name": "Emerson",
+        "posting_count": 4
+      },
+      {
+        "name": "Oracle Corporation",
+        "posting_count": 4
+      },
+      {
+        "name": "Procore",
+        "posting_count": 3
+      },
+      {
+        "name": "Q2 Software",
+        "posting_count": 3
+      },
+      {
+        "name": "Apex Systems",
+        "posting_count": 2
+      },
+      {
+        "name": "CBRE",
+        "posting_count": 2
+      },
+      {
+        "name": "Care.com",
+        "posting_count": 2
+      },
+      {
+        "name": "Charles Schwab",
+        "posting_count": 2
+      },
+      {
+        "name": "Cisco",
+        "posting_count": 2
+      }
+    ]
+  },
+  "compensation": {
+    "salary_available": true,
+    "disclosed_count": 97,
+    "disclosure_rate": 1.0,
+    "currency": "USD",
+    "period": "year",
+    "minimum": 77845.97,
+    "p25": 124884.27,
+    "median": 148404.19,
+    "p75": 181500.0,
+    "maximum": 360006.25
+  },
+  "skills": [
+    {
+      "skill": "C++",
+      "count": 6,
+      "percentage": 6.2,
+      "category": "required"
+    },
+    {
+      "skill": "R",
+      "count": 5,
+      "percentage": 5.2,
+      "category": "required"
+    },
+    {
+      "skill": "Java",
+      "count": 4,
+      "percentage": 4.1,
+      "category": "required"
+    },
+    {
+      "skill": "Python",
+      "count": 4,
+      "percentage": 4.1,
+      "category": "required"
+    },
+    {
+      "skill": "CI/CD",
+      "count": 2,
+      "percentage": 2.1,
+      "category": "required"
+    },
+    {
+      "skill": "GCP",
+      "count": 2,
+      "percentage": 2.1,
+      "category": "required"
+    },
+    {
+      "skill": "React",
+      "count": 2,
+      "percentage": 2.1,
+      "category": "required"
+    },
+    {
+      "skill": "TypeScript",
+      "count": 2,
+      "percentage": 2.1,
+      "category": "required"
+    },
+    {
+      "skill": "dbt",
+      "count": 2,
+      "percentage": 2.1,
+      "category": "required"
+    },
+    {
+      "skill": "AI",
+      "count": 1,
+      "percentage": 1.0,
+      "category": "required"
+    },
+    {
+      "skill": "API integrations",
+      "count": 1,
+      "percentage": 1.0,
+      "category": "required"
+    },
+    {
+      "skill": "CI",
+      "count": 1,
+      "percentage": 1.0,
+      "category": "required"
+    },
+    {
+      "skill": "ETL pipelines",
+      "count": 1,
+      "percentage": 1.0,
+      "category": "required"
+    },
+    {
+      "skill": "Frontend Platform",
+      "count": 1,
+      "percentage": 1.0,
+      "category": "required"
+    },
+    {
+      "skill": "IC design",
+      "count": 1,
+      "percentage": 1.0,
+      "category": "required"
+    }
+  ],
+  "insights": [],
+  "recommendations": {
+    "suggested_job_title": "Software Engineer",
+    "salary_band": {
+      "currency": "USD",
+      "period": "year",
+      "minimum": 124884.27,
+      "median": 148404.19,
+      "maximum": 181500.0
+    },
+    "priority_skills": [
+      "C++",
+      "R",
+      "Java",
+      "Python",
+      "CI/CD"
+    ]
+  },
+  "hiring_outlook": {
+    "classification": "Favourable",
+    "reason": "High recent volume (36 postings in 7 days; 97 in 30 days) across 64 unique employers indicates broad, active hiring demand."
+  },
+  "run_notes": {
+    "run_id": "run-831670accac2",
+    "timestamp": "2026-12-14T16:41:39.851376Z",
+    "questions_asked": [],
+    "answers_received": {
+      "role": "Software Engineer",
+      "location": "Austin, TX"
+    },
+    "postings_analyzed": 97,
+    "assumptions": [
+      "All figures are drawn directly from the provided deterministic statistics; no external data was used."
+    ],
+    "limitations": []
+  }
+}

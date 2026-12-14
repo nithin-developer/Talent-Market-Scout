@@ -1,0 +1,217 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "summary": "The Bangalore Data Analyst market shows active hiring with 98 total postings across 77 unique employers, including 35 postings added in the last 7 days and 97 in the last 30 days. Salary data is available but sparsely disclosed: only 5 of 98 postings (5.1% disclosure rate) report compensation, with a median of INR 1,600,000 per year and a range of INR 600,000 to INR 1,950,000. SQL is the most frequently requested skill, appearing in 8 postings (8.2%).",
+  "demand_and_volume": {
+    "total_postings": 98,
+    "unique_employers": 77,
+    "postings_last_7_days": 35,
+    "postings_last_30_days": 97,
+    "top_employers": [
+      {
+        "name": "Amazon",
+        "posting_count": 7
+      },
+      {
+        "name": "ADCI - Karnataka",
+        "posting_count": 3
+      },
+      {
+        "name": "Brillio",
+        "posting_count": 3
+      },
+      {
+        "name": "Eurofins GSC IT DC",
+        "posting_count": 3
+      },
+      {
+        "name": "Allegis Global Solutions",
+        "posting_count": 2
+      },
+      {
+        "name": "BlackRock",
+        "posting_count": 2
+      },
+      {
+        "name": "Euromonitor",
+        "posting_count": 2
+      },
+      {
+        "name": "India’s first online school",
+        "posting_count": 2
+      },
+      {
+        "name": "JPMorganChase",
+        "posting_count": 2
+      },
+      {
+        "name": "Schneider Electric",
+        "posting_count": 2
+      }
+    ]
+  },
+  "compensation": {
+    "salary_available": true,
+    "disclosed_count": 5,
+    "disclosure_rate": 0.051,
+    "currency": "INR",
+    "period": "year",
+    "minimum": 600000.0,
+    "p25": 1450000.0,
+    "median": 1600000.0,
+    "p75": 1700000.0,
+    "maximum": 1950000.0
+  },
+  "skills": [
+    {
+      "skill": "SQL",
+      "count": 8,
+      "percentage": 8.2,
+      "category": "required"
+    },
+    {
+      "skill": "Azure",
+      "count": 5,
+      "percentage": 5.1,
+      "category": "required"
+    },
+    {
+      "skill": "Python",
+      "count": 5,
+      "percentage": 5.1,
+      "category": "required"
+    },
+    {
+      "skill": "ETL",
+      "count": 4,
+      "percentage": 4.1,
+      "category": "required"
+    },
+    {
+      "skill": "PySpark",
+      "count": 4,
+      "percentage": 4.1,
+      "category": "required"
+    },
+    {
+      "skill": "AWS",
+      "count": 3,
+      "percentage": 3.1,
+      "category": "required"
+    },
+    {
+      "skill": "Data Management",
+      "count": 3,
+      "percentage": 3.1,
+      "category": "required"
+    },
+    {
+      "skill": "Data Science",
+      "count": 3,
+      "percentage": 3.1,
+      "category": "required"
+    },
+    {
+      "skill": "Power BI",
+      "count": 3,
+      "percentage": 3.1,
+      "category": "required"
+    },
+    {
+      "skill": "AI",
+      "count": 2,
+      "percentage": 2.0,
+      "category": "required"
+    },
+    {
+      "skill": "Agentic systems",
+      "count": 2,
+      "percentage": 2.0,
+      "category": "required"
+    },
+    {
+      "skill": "Databricks",
+      "count": 2,
+      "percentage": 2.0,
+      "category": "required"
+    },
+    {
+      "skill": "GenAI",
+      "count": 2,
+      "percentage": 2.0,
+      "category": "required"
+    },
+    {
+      "skill": "Go",
+      "count": 2,
+      "percentage": 2.0,
+      "category": "required"
+    },
+    {
+      "skill": "AI Tools",
+      "count": 1,
+      "percentage": 1.0,
+      "category": "required"
+    }
+  ],
+  "insights": [
+    {
+      "finding": "Employer base is highly fragmented",
+      "confidence": "High",
+      "supporting_postings": 98,
+      "explanation": "77 unique employers account for 98 postings; the top employer, Amazon, has only 7 postings, indicating broad-based demand rather than concentration by a few firms."
+    },
+    {
+      "finding": "Recent hiring momentum is strong",
+      "confidence": "High",
+      "supporting_postings": 35,
+      "explanation": "35 postings appeared in the last 7 days, representing roughly 36% of the total 98-posting volume."
+    },
+    {
+      "finding": "Compensation visibility is limited",
+      "confidence": "Medium",
+      "supporting_postings": 5,
+      "explanation": "Only 5 postings disclose salary (5.1% disclosure rate), so the reported INR 600,000–1,950,000 range and INR 1,600,000 median should be treated as indicative rather than comprehensive."
+    },
+    {
+      "finding": "Core technical skills cluster around SQL and cloud/analytics tools",
+      "confidence": "High",
+      "supporting_postings": 98,
+      "explanation": "SQL leads required skills at 8 postings (8.2%), followed by Azure and Python at 5 postings each (5.1%), and ETL/PySpark at 4 postings each (4.1%)."
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Data Analyst",
+    "salary_band": {
+      "currency": "INR",
+      "period": "year",
+      "minimum": 1450000.0,
+      "median": 1600000.0,
+      "maximum": 1700000.0
+    },
+    "priority_skills": [
+      "SQL",
+      "Azure",
+      "Python",
+      "ETL",
+      "PySpark"
+    ]
+  },
+  "hiring_outlook": {
+    "classification": "Favourable",
+    "reason": "High recent volume (35 postings in 7 days) spread across 77 unique employers signals strong, broad-based hiring demand for Data Analysts in Bangalore."
+  },
+  "run_notes": {
+    "run_id": "run-c14acc9802c0",
+    "timestamp": "2026-12-14T16:38:42.076901Z",
+    "questions_asked": [],
+    "answers_received": {},
+    "postings_analyzed": 98,
+    "assumptions": [
+      "Skill percentages are calculated against the total 98 postings.",
+      "Salary figures are annual and denominated in INR.",
+      "Disclosure rate of 0.051 equals 5 disclosed postings out of 98 total."
+    ],
+    "limitations": []
+  }
+}
