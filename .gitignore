@@ -1,6 +1,7 @@
 # Secrets and local environment
 .env
 backend/.env
+frontend/.env
 
 # Assessment PDF (confidential per assessment rules)
 Joveo_Talent_Agent_Assessment.pdf
